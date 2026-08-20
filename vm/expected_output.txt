@@ -1,0 +1,21 @@
+VENDING MACHINE SIMULATION
+
+Product Price = ₹15
+
+TEST 1
+Input: ₹5 + ₹10
+Expected:
+Dispense = 1
+Change5  = 0
+
+TEST 2
+Input: ₹10 + ₹5
+Expected:
+Dispense = 1
+Change5  = 0
+
+TEST 3
+Input: ₹10 + ₹10
+Expected:
+Dispense = 1
+Change5  = 1
